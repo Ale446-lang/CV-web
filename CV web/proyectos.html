@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Técnico | Código Fuente y Juegos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0b0f19;
+            color: #f8fafc;
+            font-family: system-ui, -apple-system, sans-serif;
+        }
+        .navbar-tech {
+            background-color: #131a26;
+            border-bottom: 1px solid #1e293b;
+            padding: 20px 0;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .navbar-tech .nav-link {
+            color: #94a3b8;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+        .navbar-tech .nav-link:hover, .navbar-tech .nav-link.active {
+            color: #10b981 !important;
+        }
+        .page-title {
+            font-size: 2rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            color: #ffffff;
+            text-transform: uppercase;
+            border-left: 5px solid #10b981;
+            padding-left: 15px;
+            margin-bottom: 40px;
+        }
+        .cyber-card {
+            background-color: #131a26;
+            border: 1px solid #1e293b;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            height: 100%;
+        }
+        .cyber-card:hover {
+            border-color: #10b981;
+            transform: translateY(-4px);
+            box-shadow: 0 10px 20px rgba(16, 185, 129, 0.05);
+        }
+        .card-img-wrap {
+            position: relative;
+            background-color: #000000;
+            height: 190px;
+        }
+        .card-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.85;
+            transition: opacity 0.3s ease;
+        }
+        .cyber-card:hover .card-img-wrap img {
+            opacity: 1;
+        }
+        .card-content {
+            padding: 24px;
+        }
+        .card-project-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+        .card-project-desc {
+            color: #94a3b8;
+            font-size: 0.88rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        .tech-pill {
+            display: inline-block;
+            font-size: 0.7rem;
+            color: #94a3b8;
+            background-color: #1e293b;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-right: 6px;
+            margin-bottom: 6px;
+        }
+        .btn-git-source {
+            display: block;
+            text-align: center;
+            background-color: #1e293b;
+            color: #f8fafc;
+            border: 1px solid #334155;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            padding: 10px 0;
+            border-radius: 6px;
+            transition: all 0.2s ease;
+            text-decoration: none;
+        }
+        .btn-git-source:hover {
+            background-color: transparent;
+            color: #10b981;
+            border-color: #10b981;
+        }
+        footer {
+            background-color: #131a26;
+            border-top: 1px solid #1e293b;
+            color: #64748b;
+            font-size: 0.8rem;
+            font-family: 'Courier New', Courier, monospace;
+        }
+    </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-tech sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-white tracking-widest" href="index.html">MI PORTAFOLIO</a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="index.html">01// Inicio</a>
+                <a class="nav-link" href="habilidades.html">02// Competencias</a>
+                <a class="nav-link active" href="proyectos.html">03// Producciones</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5 py-2">
+        <h2 class="page-title">Proyectos de Software Desarrollados</h2>
+        
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+                <div class="cyber-card">
+                    <div class="card-img-wrap">
+                        <img src="imagenes/Plataforma.jpeg" alt="Plataformas 2D">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-project-title">Aventura de Plataformas 2D</h4>
+                        <p class="card-project-desc">Entorno de juego interactivo con físicas aplicadas. Implementa mapeo algorítmico mediante matrices de bloques (tiles), renderizado pixel-art y rutinas matemáticas complejas para la detección precisa de colisiones laterales y verticales.</p>
+                        <div class="mb-4">
+                            <span class="tech-pill">C++</span>
+                            <span class="tech-pill">Mapeo Lógico</span>
+                        </div>
+                        <a href="https://github.com/Ale446-lang/ClashBros" target="_blank" class="btn btn-git-source">Inspeccionar Código</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="cyber-card">
+                    <div class="card-img-wrap">
+                        <img src="imagenes/Space.jpeg" alt="Space Invaders">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-project-title">Space Invaders: Star Wars</h4>
+                        <p class="card-project-desc">Clon algorítmico del legendario arcade adaptado temáticamente. Arquitectura estructurada para la gestión dinámica de múltiples proyectiles simultáneos, listas de enemigos móviles por hilos de juego y contador persistente de puntos.</p>
+                        <div class="mb-4">
+                            <span class="tech-badge tech-pill">Python / Pygame</span>
+                            <span class="tech-badge tech-pill">Listas Dinámicas</span>
+                        </div>
+                        <a href="https://github.com/Ale446-lang/space_invaders" target="_blank" class="btn btn-git-source">Inspeccionar Código</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="cyber-card">
+                    <div class="card-img-wrap">
+                        <img src="imagenes/Arkanoid.jpeg" alt="Arkanoid Arcade">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-project-title">Arkanoid Engine</h4>
+                        <p class="card-project-desc">Desarrollo lógico enfocado en vectores de movimiento. Cálculos trigonométricos e impactos mecánicos para simular el rebote variable de la bola en función del punto de contacto exacto sobre la plataforma controlada.</p>
+                        <div class="mb-4">
+                            <span class="tech-pill">Programación Lógica</span>
+                            <span class="tech-pill">Vectores 2D</span>
+                        </div>
+                        <a href="https://github.com/Ale446-lang/Arkanoid-game" target="_blank" class="btn btn-git-source">Inspeccionar Código</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="cyber-card">
+                    <div class="card-img-wrap">
+                        <img src="imagenes/Pong.jpeg" alt="Pong Multiplayer">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-project-title">Pong Multijugador Sincrónico</h4>
+                        <p class="card-project-desc">Mapeo del clásico pionero de la computación. Estructurado con escucha de hilos de teclado simultáneos (Input Handling) para dos usuarios locales, bucle de juego predictivo y automatización de marcas y puntajes.</p>
+                        <div class="mb-4">
+                            <span class="tech-pill">Loop de Juego</span>
+                            <span class="tech-pill">Captura de Inputs</span>
+                        </div>
+                        <a href="https://github.com/Ale446-lang/pong-game" target="_blank" class="btn btn-git-source">Inspeccionar Código</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="text-center py-4 mt-auto">
+        <div class="container">
+            <p class="mb-0 m-0">// compilado_en: 2026 // dev: [Tu Nombre] // entregado_via: github</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
